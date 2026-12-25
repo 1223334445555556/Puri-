@@ -6,7 +6,9 @@ import { fileURLToPath } from "node:url";
 const require = createRequire(import.meta.url);
 const nextBin = require.resolve("next/dist/bin/next");
 const port = String(process.env.PORT || "3000");
-const hostname = process.env.HOSTNAME || "0.0.0.0";
+// Always bind all interfaces. Hosting platforms (e.g. Render) set HOSTNAME to the
+// container name, which would make the server unreachable from the public proxy.
+const hostname = process.env.BIND_HOST || "0.0.0.0";
 
 const child = spawn(
   process.execPath,
