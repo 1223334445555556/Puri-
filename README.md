@@ -8,6 +8,14 @@
 - Mobile-first, works on slow networks
 - Built with Next.js + Google Gemini
 
+**Try it live:** https://puri-ai-new.onrender.com
+
+## Demo
+
+![PURI AI answering a farming question in Hindi](docs/puri-ai-demo.gif)
+
+Full demo video (43s): [docs/puri-ai-demo.mp4](docs/puri-ai-demo.mp4)
+
 ---
 
 # PURI AI
